@@ -1,0 +1,16 @@
+Film 0 part 0 67.6 s 124 distinct sample sizes
+Film 1 part 0 20.5 s 17 distinct sample sizes
+Film 2 part 0 20.5 s 23 distinct sample sizes
+Film 3 part 1 5.9 s 12 distinct sample sizes
+Film 3 part 2 5.6 s 11 distinct sample sizes
+Artwork, hidden tab, timeout and missed call OK
+Chapter 1 walkable cells 23061 objects 36 unreachable []
+Ending 1 2 OK 100 2 calls 12 steps
+Ending 1 0 OK 0 1 calls 12 steps
+Ending 1 1 OK 61 1 calls 12 steps
+Chapter 2 walkable cells 33078 objects 45 unreachable []
+Ending 2 2 OK 100 5 calls 15 steps
+Ending 2 0 OK 0 2 calls 12 steps
+Ending 2 1 OK 62 2 calls 12 steps
+Chapter 2 walkable cells 33078 objects 45 unreachable []
+Ending 2 2 OK 100 5 calls 16 steps

@@ -1,0 +1,68 @@
+\documentclass[12pt,a4paper]{article}
+\usepackage{fontspec,graphicx,tabularx,lastpage,fancyhdr}
+\usepackage[left=27mm,right=17mm,top=26mm,bottom=22mm,headheight=16pt]{geometry}
+\IfFontExistsTF{Liberation Serif}{\setmainfont{Liberation Serif}}{\setmainfont{Times New Roman}}
+\newcommand{\student}{Галкин Андрей}
+\newcommand{\groupid}{Б25-517}
+\renewcommand{\contentsname}{Содержание}
+\setcounter{tocdepth}{1}
+\setlength{\parindent}{12.5mm}
+\setlength{\parskip}{4pt}
+\linespread{1.15}
+\sloppy\raggedbottom
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Я всё помню \quad / \quad \kind}
+\fancyhead[R]{\small \code\quad\textbar\quad \thepage}
+\fancyfoot[C]{\small НИЯУ МИФИ \quad / \quad Б25-517 \quad / \quad 2026}
+\newcommand{\front}[1]{
+\begin{document}
+\thispagestyle{empty}
+\begin{center}
+Национальный исследовательский ядерный университет\\
+«МИФИ»\\[12mm]
+Курс «Генеративный искусственный интеллект. Модели и методы»
+\end{center}
+\vspace{10mm}
+\begin{flushright}
+УТВЕРЖДАЮ\\[6mm]
+\rule{60mm}{0.4pt}\\[4mm]
+«\rule{8mm}{0.4pt}» \rule{29mm}{0.4pt} 20\_\_ г.
+\end{flushright}
+\vfill
+\begin{center}
+{\large Компьютерная игра}\\[5mm]
+{\huge\bfseries «Я ВСЁ ПОМНЮ»}\\[8mm]
+{\Large\bfseries \kind}\\[4mm]
+Лист утверждения\\[3mm]\code-ЛУ
+\end{center}
+\vfill
+\begin{flushright}Исполнитель \quad \student\\[3mm]Группа \quad \groupid\\[3mm]Подпись \quad\rule{40mm}{0.4pt}\end{flushright}
+\vfill\centerline{Москва, 2026}
+\clearpage\setcounter{page}{1}\thispagestyle{empty}
+\begin{center}
+НИЯУ МИФИ\\[1cm]
+УТВЕРЖДАЕТСЯ\\\code-ЛУ
+\vfill
+{\large Большое домашнее задание}\\[6mm]
+{\LARGE\bfseries Компьютерная игра «Я всё помню»}\\[9mm]
+{\Large \kind}\\[4mm]
+\code\\[5mm]Листов \pageref{LastPage}
+\vfill
+Выполнил студент группы \groupid\\[2mm]\student
+\vfill Москва, 2026
+\end{center}
+\clearpage
+\section*{Аннотация}#1
+\tableofcontents\clearpage}
+\newcommand{\gridstart}{\par\begingroup\renewcommand{\arraystretch}{1.35}\small\noindent}
+\newcommand{\shot}[2]{\begin{center}\includegraphics[width=.94\linewidth]{#1.jpg}\\[1mm]{\small #2}\end{center}}
+\newcommand{\finishdoc}{\clearpage\section*{Лист регистрации изменений}
+\addcontentsline{toc}{section}{Лист регистрации изменений}
+\gridstart%
+\footnotesize\setlength{\tabcolsep}{2pt}%
+\begin{tabularx}{\linewidth}{|c|*{4}{>{\centering\arraybackslash}X|}c|c|c|c|}
+\hline Изм. & \multicolumn{4}{c|}{Номера листов} & Всего & № док. & Подп. & Дата\\
+\cline{2-5} & Изм. & Зам. & Нов. & Аннул. & листов &&&\\\hline
+\regrow\regrow\regrow\regrow\regrow\regrow\regrow\regrow\regrow\regrow\regrow\regrow
+\end{tabularx}\par\endgroup}
+\newcommand{\regrow}{\rule{0pt}{11mm}&&&&&&&&\\\hline}

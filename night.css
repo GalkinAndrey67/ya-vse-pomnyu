@@ -1,0 +1,60 @@
+#home,#film{position:fixed;inset:0;z-index:6;background:#100e20;color:#fff4d9}
+#night,#frame{width:100%;height:100%;object-fit:cover;image-rendering:pixelated;cursor:default}
+#frame{object-fit:contain;cursor:pointer}
+#home:after{content:'';position:absolute;inset:0;background:linear-gradient(90deg,#0e0e20 0%,#151024e6 22%,transparent 68%),radial-gradient(ellipse,#17072500 55%,#0d08167d)}
+#cover{position:absolute;z-index:1;left:10%;top:50%;transform:translateY(-50%)}
+#cover small{color:#ffb975;letter-spacing:4px;font: bold clamp(10px,1.35vh,16px) monospace}
+#cover h1{font:bold min(12vh,10vw)/.87 Georgia;letter-spacing:-.055em;margin:3.3vh 0 5vh;text-shadow:0 6px #7f3039}
+#cover span{color:#ff845d}
+#mainButtons{display:grid;gap:.45vh;width:min(34vw,355px)}
+#mainButtons button{font:clamp(14px,2.4vh,24px) Georgia;background:transparent;text-align:left;padding:.87vh 15px;border-radius:0;color:#ffe4bf;border-left:2px solid #ffc68055;transition:.18s}
+#mainButtons button:first-child,#mainButtons button:hover:enabled{padding-left:24px;border-color:#ffe6ba;color:#fff4ca;background:linear-gradient(90deg,#b23743,#8b2a3800)}
+#mainButtons button:disabled{opacity:.42;cursor:default}
+#caption{position:absolute;bottom:5vh;left:15%;right:15%;background:#151226ee;padding:2vh 3vw;box-shadow:0 0 0 2px #e6ad76,0 0 0 7px #22162b;font:clamp(18px,3.2vh,36px)/1.32 Georgia;pointer-events:none;min-height:15vh}
+#caption b{font:bold 16px monospace;text-transform:uppercase;letter-spacing:3px}
+#caption:after{content:'▼';position:absolute;bottom:10%;right:2%;color:#e6ad76;font:14px monospace}
+#skip,#warning{position:absolute;right:2vw;top:3vh;width:auto;background:#181324cf;color:#ffdead;font:15px Georgia;z-index:8}
+#warning{position:fixed}
+.cinema #dinner{background:linear-gradient(90deg,#101428,#36716f 3%,#143437 5%,#1a4244)}
+.cinema #leaf{background-color:#e1e4d7}
+.cinema #tabs button[aria-selected=true],.cinema #choices button:only-child{background:#155152}
+.cinema #speaker,.cinema #question,.cinema #bond{color:#15494c}
+.cinema #level{background:#227979}
+input{font:18px monospace;padding:10px;width:100%;accent-color:#24605b}
+dialog[open]{animation:arrive .24s ease-out}
+@keyframes arrive{from{transform:translateY(25px);opacity:0}}
+body.date dialog{width:min(440px,44vw)}
+#actions button{line-height:1.28}
+@media(max-height:740px){#paper{padding:10px 6%}#choices button{padding-block:8px}#event{margin:8px 0}}
+#menuKey{position:fixed;left:2vw;top:3vh;z-index:3;display:none;width:auto;color:#fce2af;background:#180f1fc4;border:1px solid #e8ba745c;font:14px Georgia;padding:9px 16px}
+.date #menuKey{display:block}
+#menuKey:hover{background:#622034}
+#actions input:focus{outline-color:#a34c3b}
+#actions .accept{background:#21604a}
+#actions .reject{background:#9e3b46}
+dialog.phone{border-radius:29px;border:5px solid #47394f;background:linear-gradient(154deg,#19213b,#14202c 55%,#381f32);color:#fff3dc;box-shadow:0 12px 40px #10091b95,inset 0 0 0 1px #dd9f6a66}
+dialog.phone:before{width:24%;height:7px;top:7px;left:38%;background:#0d0e17;clip-path:none;border-radius:4px}
+dialog.phone #status{color:#e8bc83}
+dialog.phone h2{color:#ffdaa3}
+dialog.phone blockquote{border-color:#69817c;font:18px/1.45 Georgia}
+dialog.phone button{background:#39435f}
+dialog.phone button:hover{filter:brightness(1.24)}
+dialog.phone.ringing{animation:arrive .24s ease-out,vibrate .18s .3s 4}
+dialog.phone.ringing h2:before{content:'☎';margin-right:12px}
+@keyframes vibrate{25%{transform:rotate(1deg)}75%{transform:rotate(-1deg)}}
+#actions .accept:before{content:'↗  '}
+#actions .reject:before{content:'×  '}
+#paper{scrollbar-color:#b69068 transparent}
+body.date #dinner{animation:arrive .4s ease}
+@media (max-width:950px){.date #dinner{padding:9px 9px 9px 16px}#bond{margin:0 4%;font-size:13px;gap:6px}#paper{padding:12px 5%}#tabs{padding:0 3%}}
+dialog.plan{width:min(590px,90vw,68vh);padding:22px 26px}
+dialog.plan h2{margin:8px 0 0;font-size:clamp(20px,3.6vh,30px)}
+dialog.plan #photo{width:auto;height:min(60vh,72vw);max-width:100%;margin:auto;image-rendering:auto;object-fit:contain}
+#planKey{width:auto;background:#1b1617df;color:#fff4d9;border:1px solid #ffdc9838;font-size:14px}
+#planKey:hover{background:#42302b}
+#start{max-width:94vw;white-space:normal;text-align:center}
+@media(max-width:900px){footer{gap:7px;font-size:11px;padding:12px 10px}#planKey,#notes{padding:9px}}
+dialog.phone progress{appearance:none;display:block;width:100%;height:4px;margin-top:12px;border:0;border-radius:4px;overflow:hidden;background:#584051;color:#f6cb80}
+dialog.phone progress::-webkit-progress-bar{background:#584051}
+dialog.phone progress::-webkit-progress-value{background:#f6cb80}
+dialog.phone progress::-moz-progress-bar{background:#f6cb80}

@@ -1,0 +1,37 @@
+.date aside,.date header,.date #start,.date footer,.date #dot,.date #hint,#dinner{display:none}
+.date canvas{cursor:default}
+.date:after{right:35%;background:radial-gradient(ellipse at 50% 40%,transparent 42%,#1e060f65)}
+.date #dinner{position:fixed;inset:0 0 0 65%;display:flex;padding:14px 14px 14px 23px;background:linear-gradient(90deg,#230e15,#823635 3%,#4b151f 5%,transparent 6%),repeating-radial-gradient(ellipse at 5% 80%,#ffffff07 0 1px,transparent 1px 4px),#651f2a;color:#392024;box-shadow:-14px 0 30px #17081077,inset 0 0 10px #1a080c}
+#leaf{flex:1;min-width:0;display:flex;flex-direction:column;border-radius:4px 11px 9px 3px;background:linear-gradient(90deg,#b0845e66,transparent 8%,transparent 96%,#ab754021),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' opacity='.15' filter='url(%23n)'/%3E%3C/svg%3E"),#fbf0d9;box-shadow:2px 2px #ad8566,4px 4px #f4dcb3,5px 5px #ad8566,7px 7px #eed7b2;overflow:hidden}
+#tabs{display:flex;gap:6px;justify-content:center;padding:0 6%;flex:none}
+#tabs button{flex:1;padding:13px 3px 20px;font:bold clamp(11px,.85vw,15px) Georgia;background:#705040;color:#fff4d8;border-radius:0;clip-path:polygon(0 0,100% 0,100% 100%,50% 82%,0 100%);transition:padding .25s;align-self:start}
+#tabs button:nth-child(2){background:#315654}
+#tabs button:nth-child(3){background:#684656}
+#tabs button[aria-selected=true]{background:#962e39;padding-bottom:29px;color:white}
+#paper{flex:1;min-height:0;overflow:auto;scrollbar-width:thin;padding:clamp(12px,3vh,36px) 7% 18px;transform-origin:left center}
+.flip{animation:leaf .34s ease-out}
+@keyframes leaf{from{transform:perspective(800px) rotateY(-49deg);opacity:.2;filter:brightness(.7)}to{opacity:1;transform:none}}
+#stage{display:block;color:#955333;letter-spacing:2px;text-align:center;font:bold 11px/1.5 Arial}
+#question{font:normal clamp(23px,2.1vw,38px)/1.08 Georgia;margin:12px auto;text-align:center;color:#642432}
+#event,#speech,#archiveText p,#extras button,#choices button,#bond{font:clamp(15px,1.14vw,21px)/1.42 Georgia}
+#event{color:#705342;font-style:italic;margin:14px 0}
+#speaker{display:block;color:#912d3b;font:bold 18px Georgia}
+#speech{font-size:clamp(17px,1.35vw,25px);margin:7px 0 15px}
+#choices{display:flex;flex-direction:column;counter-reset:option;border-top:1px solid #aa774d66}
+#choices button,#extras button{position:relative;text-align:left;background:none;border-radius:0;color:#3b2722;border-bottom:1px solid #aa774d66;padding:clamp(9px,1.52vh,19px) 4px clamp(9px,1.52vh,19px) 30px}
+#choices button:before{counter-increment:option;content:counter(option) ".";position:absolute;left:2px;color:#983b3c;font-style:normal}
+#choices .act,#extras button{color:#684f3e;font-style:italic}
+#choices button:hover,#extras button:hover{background:#d9af7044;color:#832031}
+#choices button:only-child,#archiveText button,#choices .next{background:#80283a;color:#fff4da;text-align:center;padding:12px;border-radius:5px;margin-top:12px}
+#choices .next:before,#choices button:only-child:before{display:none}
+#extras{margin:14px 0 0;color:#712635}
+summary{cursor:pointer;font:bold 15px Georgia;padding:8px 0}
+#extras button{padding:9px 0}
+#archiveText p{border-bottom:1px solid #be955766;padding-bottom:15px;overflow-wrap:anywhere;white-space:pre-wrap;user-select:text}
+#bond{margin:0 7%;padding:13px 0 18px;border-top:1px solid #be955766;color:#842635;font-size:15px;display:flex;align-items:center;gap:12px}
+#meter{height:6px;flex:1;background:#d5bfa2;border-radius:4px;overflow:hidden}
+#level{height:100%;background:linear-gradient(90deg,#912535,#cb5454);transition:width .6s}
+#sound{width:auto;padding:6px 9px;background:transparent;color:#783540;border:1px solid #ad8065;font:13px Georgia}
+.date dialog{margin:auto 2vw auto auto;width:31vw}
+.date dialog::backdrop{backdrop-filter:none;background:#1a0a1044}
+@media(prefers-reduced-motion:reduce){.flip{animation:none}}
